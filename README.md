@@ -1,41 +1,71 @@
 # Sebastian Paszek
 
-**Acoustician | Environmental Noise | Building Acoustics | Applied Technology**
+**Acoustician | Technology Entrepreneur | Environmental Noise | Applied Software Development**
 
-I am an acoustician and co-founder of [The Soundproof Windows](https://thesoundproofwindows.co.uk/), a UK-based business specialising in acoustic windows, doors and secondary glazing.
+I am an acoustician, technology entrepreneur and co-founder of The Soundproof Windows, a UK-based business specialising in acoustic windows, doors and secondary glazing.
 
-My professional interests lie at the intersection of acoustic science, building performance, environmental data and practical engineering. I am particularly interested in how software and data analysis can improve our understanding of noise and support better decisions in the built environment.
+My professional background combines acoustics, software development, digital technology, data analysis and entrepreneurship.
 
-## Areas of interest
+I previously founded and ran Spot Studio, a London-based software development and digital agency specialising in bespoke web applications, e-commerce platforms, user experience, data analytics and conversion optimisation.
 
-- Environmental noise measurement and mapping
-- Building acoustics and sound insulation
-- Acoustic modelling and performance analysis
-- Road, railway and aircraft noise
-- Geospatial analysis and environmental datasets
-- Acoustic glazing and façade performance
-- Heritage and conservation acoustics
-- AI-assisted research, data analysis and business automation
-- Applied software development
+Today, I bring these disciplines together to explore how acoustic science, software, environmental datasets and emerging technologies can help us better understand noise and improve the built environment.
 
-## Professional background
+## Professional Background
+
+### Acoustics and Engineering
 
 I hold the **Institute of Acoustics Certificate of Competence in Environmental Noise Measurement**, awarded in 2018.
 
-My practical experience includes environmental noise measurement, diagnostic acoustic surveys, domestic noise investigations, floor impact sound insulation testing and the acoustic assessment of windows, glazing and building openings.
+My practical experience includes:
 
-## Research and development interests
+- Environmental noise measurement
+- Diagnostic acoustic surveys
+- Building acoustics and sound insulation
+- Domestic noise investigations
+- Floor impact sound insulation testing
+- Acoustic assessment of windows, glazing and building openings
+- Heritage and conservation acoustics
+- Acoustic specification and performance analysis
 
-I am interested in developing practical tools that connect acoustic theory, environmental datasets and real-world building performance.
+### Software and Digital Technology
 
-Areas of exploration include:
+As the founder of Spot Studio, I led a digital technology business delivering software and web development projects, e-commerce solutions and data-driven digital strategies.
 
-- Geographic noise exposure analysis
-- Environmental noise data visualisation
-- Acoustic assessment tools
-- Frequency-dependent sound insulation analysis
+My previous professional experience includes:
+
+- Bespoke software and web application development
+- E-commerce platforms and digital infrastructure
+- Technical project management
+- User experience and interface design
+- Data analytics and visualisation
+- A/B testing and experimentation
+- Conversion rate optimisation
+- Digital business strategy
+
+## Current Research and Development Interests
+
+My current interests focus on the intersection of acoustic science, environmental research, software and data analysis.
+
+- Environmental noise mapping
+- Geographic Information Systems (GIS)
+- Road, railway and aircraft noise analysis
+- Environmental dataset processing
+- Acoustic modelling and performance analysis
+- Frequency-dependent sound insulation
+- Acoustic data visualisation
 - Data-driven acoustic specification
-- AI-assisted technical research
+- Applied artificial intelligence
+- Research automation
+- Decision-support systems
+- Business intelligence and process automation
+
+I am particularly interested in developing practical tools that connect theoretical acoustic performance with real-world measurements and environmental conditions.
+
+## Selected Previous Work
+
+- [Muc-Off – Conversion Optimisation Case Study, published by VWO](https://vwo.com/success-stories/muc-off/)
+- [Focus on the ICT Sector in Nigeria – Interview, 2016](https://proshare.co/articles/focus-on-ict-sector-in-nigeria)
+- [E-commerce Digital Marketing Strategy – Published Article, 2015](https://www.linkedin.com/pulse/how-create-ecommerce-digital-marketing-strategy-2016-sebastian-paszek)
 
 ## Websites
 
