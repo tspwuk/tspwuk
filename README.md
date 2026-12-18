@@ -74,5 +74,6 @@ I am particularly interested in developing practical tools that connect theoreti
 | [Sebastian Paszek](https://www.sebastianpaszek.com/) | Professional background, acoustic research and commentary |
 | [The Soundproof Windows](https://thesoundproofwindows.co.uk/) | Specialist acoustic windows, doors and secondary glazing |
 | [The Soundproofing](https://thesoundproofing.co.uk/) | Educational resources on acoustics, noise transmission and soundproofing |
+| [Gresham-Bell](https://greshambell.co.uk/) | Architectural timber secondary glazing, focus is independent engineered timber secondary windows for residential, heritage, commercial and studio projects.  |
 
 United Kingdom
